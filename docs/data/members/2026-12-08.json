@@ -7,54 +7,6 @@
       "board_name": "AI算力",
       "members": [
         {
-          "code": "000021.SZ",
-          "name": "深科技",
-          "day_change_pct": 3.8491,
-          "change_5d_pct": -1.6206,
-          "turnover_amount": 441080.0,
-          "turnover_vs_20d": 0.8284,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
-          "code": "000034.SZ",
-          "name": "神州数码",
-          "day_change_pct": -8.0205,
-          "change_5d_pct": 13.2829,
-          "turnover_amount": 2190493.0,
-          "turnover_vs_20d": 3.3074,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
-          "code": "000062.SZ",
-          "name": "深圳华强",
-          "day_change_pct": -2.863,
-          "change_5d_pct": 32.1892,
-          "turnover_amount": 1521156.0,
-          "turnover_vs_20d": 2.8,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
-          "code": "000620.SZ",
-          "name": "盈新发展",
-          "day_change_pct": 5.6769,
-          "change_5d_pct": 2.1097,
-          "turnover_amount": 1360823.0,
-          "turnover_vs_20d": 0.9559,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
           "code": "000670.SZ",
           "name": "盈方微",
           "day_change_pct": 3.1457,
@@ -97,6 +49,18 @@
           "change_5d_pct": 4.573,
           "turnover_amount": 131243.0,
           "turnover_vs_20d": 1.0148,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
+          "code": "001309.SZ",
+          "name": "德明利",
+          "day_change_pct": 2.9871,
+          "change_5d_pct": -6.6833,
+          "turnover_amount": 126169.0,
+          "turnover_vs_20d": 0.705,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -223,6 +187,18 @@
           "quote_status": "ok"
         },
         {
+          "code": "002654.SZ",
+          "name": "万润科技",
+          "day_change_pct": 4.4369,
+          "change_5d_pct": 2.5698,
+          "turnover_amount": 326195.0,
+          "turnover_vs_20d": 1.1147,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
           "code": "002975.SZ",
           "name": "博杰股份",
           "day_change_pct": 2.5705,
@@ -277,18 +253,6 @@
           "change_5d_pct": 0.1009,
           "turnover_amount": 557391.0,
           "turnover_vs_20d": 1.1787,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
-          "code": "300151.SZ",
-          "name": "昌红科技",
-          "day_change_pct": 2.5141,
-          "change_5d_pct": 4.1507,
-          "turnover_amount": 88786.0,
-          "turnover_vs_20d": 0.8054,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -385,6 +349,18 @@
           "change_5d_pct": 2.8187,
           "turnover_amount": 95834.0,
           "turnover_vs_20d": 1.1107,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
+          "code": "300604.SZ",
+          "name": "长川科技",
+          "day_change_pct": 2.8786,
+          "change_5d_pct": 1.8429,
+          "turnover_amount": 223887.0,
+          "turnover_vs_20d": 0.8363,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -523,24 +499,24 @@
           "quote_status": "ok"
         },
         {
-          "code": "301132.SZ",
-          "name": "满坤科技",
-          "day_change_pct": 1.626,
-          "change_5d_pct": -13.3377,
-          "turnover_amount": 97909.0,
-          "turnover_vs_20d": 0.6221,
+          "code": "301099.SZ",
+          "name": "雅创电子",
+          "day_change_pct": 6.0183,
+          "change_5d_pct": 0.7863,
+          "turnover_amount": 73471.0,
+          "turnover_vs_20d": 1.2064,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
           "quote_status": "ok"
         },
         {
-          "code": "301265.SZ",
-          "name": "华新科技",
-          "day_change_pct": 6.5847,
-          "change_5d_pct": -6.9732,
-          "turnover_amount": 74050.0,
-          "turnover_vs_20d": 0.6749,
+          "code": "301132.SZ",
+          "name": "满坤科技",
+          "day_change_pct": 1.626,
+          "change_5d_pct": -13.3377,
+          "turnover_amount": 97909.0,
+          "turnover_vs_20d": 0.6221,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -715,24 +691,24 @@
           "quote_status": "ok"
         },
         {
-          "code": "603316.SH",
-          "name": "诚邦股份",
-          "day_change_pct": 10.0427,
-          "change_5d_pct": 3.5176,
-          "turnover_amount": 40393.0,
-          "turnover_vs_20d": 0.3867,
+          "code": "603283.SH",
+          "name": "赛腾股份",
+          "day_change_pct": 2.6335,
+          "change_5d_pct": -0.4536,
+          "turnover_amount": 193319.0,
+          "turnover_vs_20d": 0.7858,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
           "quote_status": "ok"
         },
         {
-          "code": "603335.SH",
-          "name": "迪生力",
-          "day_change_pct": 6.383,
-          "change_5d_pct": -0.8811,
-          "turnover_amount": 89076.0,
-          "turnover_vs_20d": 0.8078,
+          "code": "603316.SH",
+          "name": "诚邦股份",
+          "day_change_pct": 10.0427,
+          "change_5d_pct": 3.5176,
+          "turnover_amount": 40393.0,
+          "turnover_vs_20d": 0.3867,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -883,6 +859,30 @@
           "quote_status": "ok"
         },
         {
+          "code": "688053.SH",
+          "name": "思科瑞",
+          "day_change_pct": 7.2199,
+          "change_5d_pct": -1.8983,
+          "turnover_amount": 2204189.0,
+          "turnover_vs_20d": 1.171,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
+          "code": "688072.SH",
+          "name": "拓荆科技",
+          "day_change_pct": 4.5773,
+          "change_5d_pct": 6.5713,
+          "turnover_amount": 6654372.0,
+          "turnover_vs_20d": 0.9995,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
           "code": "688110.SH",
           "name": "东芯股份",
           "day_change_pct": 5.0218,
@@ -968,7 +968,7 @@
         },
         {
           "code": "688206.SH",
-          "name": "概伦电子",
+          "name": "���׵���",
           "day_change_pct": 4.051,
           "change_5d_pct": -4.2788,
           "turnover_amount": 5500513.0,
@@ -980,7 +980,7 @@
         },
         {
           "code": "688216.SH",
-          "name": "气派科技",
+          "name": "���ɿƼ�",
           "day_change_pct": 4.643,
           "change_5d_pct": -2.4727,
           "turnover_amount": 3162652.0,
@@ -992,7 +992,7 @@
         },
         {
           "code": "688262.SH",
-          "name": "国芯科技",
+          "name": "��о�Ƽ�",
           "day_change_pct": 0.8457,
           "change_5d_pct": 37.464,
           "turnover_amount": 60178653.0,
@@ -1004,7 +1004,7 @@
         },
         {
           "code": "688328.SH",
-          "name": "深科达",
+          "name": "��ƴ�",
           "day_change_pct": 7.9372,
           "change_5d_pct": -2.4861,
           "turnover_amount": 4656933.0,
@@ -1016,7 +1016,7 @@
         },
         {
           "code": "688380.SH",
-          "name": "中微半导",
+          "name": "��΢�뵼",
           "day_change_pct": 7.5188,
           "change_5d_pct": 0.2805,
           "turnover_amount": 8996705.0,
@@ -1028,7 +1028,7 @@
         },
         {
           "code": "688385.SH",
-          "name": "复旦微电",
+          "name": "����΢��",
           "day_change_pct": 6.1307,
           "change_5d_pct": 5.6823,
           "turnover_amount": 18717274.0,
@@ -1040,7 +1040,7 @@
         },
         {
           "code": "688403.SH",
-          "name": "汇成股份",
+          "name": "��ɹɷ�",
           "day_change_pct": 4.2305,
           "change_5d_pct": -4.8602,
           "turnover_amount": 29418141.0,
@@ -1052,7 +1052,7 @@
         },
         {
           "code": "688416.SH",
-          "name": "恒烁股份",
+          "name": "��˸�ɷ�",
           "day_change_pct": 6.6142,
           "change_5d_pct": -5.0659,
           "turnover_amount": 5507723.0,
@@ -1064,7 +1064,7 @@
         },
         {
           "code": "688432.SH",
-          "name": "有研硅",
+          "name": "���й�",
           "day_change_pct": 7.7242,
           "change_5d_pct": 3.0869,
           "turnover_amount": 36412977.0,
@@ -1076,7 +1076,7 @@
         },
         {
           "code": "688478.SH",
-          "name": "晶升股份",
+          "name": "�����ɷ�",
           "day_change_pct": 5.9248,
           "change_5d_pct": -2.89,
           "turnover_amount": 4729512.0,
@@ -1088,7 +1088,7 @@
         },
         {
           "code": "688503.SH",
-          "name": "聚和材料",
+          "name": "�ۺͲ���",
           "day_change_pct": 4.3415,
           "change_5d_pct": -2.4401,
           "turnover_amount": 11420314.0,
@@ -1100,7 +1100,7 @@
         },
         {
           "code": "688525.SH",
-          "name": "佰维存储",
+          "name": "��ά�洢",
           "day_change_pct": 4.1558,
           "change_5d_pct": -3.5245,
           "turnover_amount": 17679944.0,
@@ -1112,7 +1112,7 @@
         },
         {
           "code": "688596.SH",
-          "name": "正帆科技",
+          "name": "�����Ƽ�",
           "day_change_pct": 0.8889,
           "change_5d_pct": -3.157,
           "turnover_amount": 16317195.0,
@@ -1124,7 +1124,7 @@
         },
         {
           "code": "688652.SH",
-          "name": "京仪装备",
+          "name": "����װ��",
           "day_change_pct": -0.0757,
           "change_5d_pct": -0.91,
           "turnover_amount": 10743539.0,
@@ -1136,7 +1136,7 @@
         },
         {
           "code": "688709.SH",
-          "name": "成都华微",
+          "name": "�ɶ���΢",
           "day_change_pct": 2.973,
           "change_5d_pct": 12.7219,
           "turnover_amount": 18322993.0,
@@ -1148,7 +1148,7 @@
         },
         {
           "code": "688727.SH",
-          "name": "恒坤新材",
+          "name": "�����²�",
           "day_change_pct": 5.8801,
           "change_5d_pct": -1.8293,
           "turnover_amount": 9511908.0,
@@ -1160,7 +1160,7 @@
         },
         {
           "code": "688766.SH",
-          "name": "普冉股份",
+          "name": "��Ƚ�ɷ�",
           "day_change_pct": 3.9594,
           "change_5d_pct": -5.1413,
           "turnover_amount": 7844272.0,
@@ -1172,7 +1172,7 @@
         },
         {
           "code": "688783.SH",
-          "name": "西安奕材-U",
+          "name": "�����Ȳ�-U",
           "day_change_pct": 6.7073,
           "change_5d_pct": -6.6943,
           "turnover_amount": 105413502.0,
@@ -1184,7 +1184,7 @@
         },
         {
           "code": "688797.SH",
-          "name": "臻宝科技",
+          "name": "�鱦�Ƽ�",
           "day_change_pct": 2.9868,
           "change_5d_pct": -4.5097,
           "turnover_amount": 2026814.0,
@@ -1195,8 +1195,20 @@
           "quote_status": "ok"
         },
         {
+          "code": "688826.SH",
+          "name": "Ƶ׼����",
+          "day_change_pct": 1.8843,
+          "change_5d_pct": 1.1625,
+          "turnover_amount": 1267492.0,
+          "turnover_vs_20d": 1.0292,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
           "code": "688835.SH",
-          "name": "高凯技术",
+          "name": "�߿�����",
           "day_change_pct": -0.0496,
           "change_5d_pct": -3.0,
           "turnover_amount": 2047128.0,
@@ -1207,25 +1219,13 @@
           "quote_status": "ok"
         },
         {
-          "code": "688981.SH",
-          "name": "中芯国际",
-          "day_change_pct": 1.2728,
-          "change_5d_pct": -1.6031,
-          "turnover_amount": 36927875.0,
-          "turnover_vs_20d": 0.6451,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
           "code": "920186.BJ",
-          "name": "中科仪",
+          "name": "�п���",
           "day_change_pct": null,
           "change_5d_pct": null,
           "turnover_amount": null,
           "turnover_vs_20d": null,
-          "data_source": "eastmoney",
+          "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
           "quote_status": "no_data"
@@ -1276,6 +1276,18 @@
           "quote_status": "ok"
         },
         {
+          "code": "002371.SZ",
+          "name": "��������",
+          "day_change_pct": 0.779,
+          "change_5d_pct": -4.5951,
+          "turnover_amount": 81840.0,
+          "turnover_vs_20d": 0.7019,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
           "code": "003026.SZ",
           "name": "�о��Ƽ�",
           "day_change_pct": 4.8731,
@@ -1294,6 +1306,18 @@
           "change_5d_pct": -3.4713,
           "turnover_amount": 28477.0,
           "turnover_vs_20d": 0.724,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
+          "code": "300223.SZ",
+          "name": "�����ɷ�",
+          "day_change_pct": 5.2882,
+          "change_5d_pct": -5.3707,
+          "turnover_amount": 278418.0,
+          "turnover_vs_20d": 0.7389,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -1396,6 +1420,18 @@
           "quote_status": "ok"
         },
         {
+          "code": "300782.SZ",
+          "name": "׿ʤ΢",
+          "day_change_pct": 6.8851,
+          "change_5d_pct": -2.3124,
+          "turnover_amount": 117784.0,
+          "turnover_vs_20d": 1.2181,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
           "code": "301297.SZ",
           "name": "���ֵ�",
           "day_change_pct": 3.8098,
@@ -1468,18 +1504,6 @@
           "quote_status": "ok"
         },
         {
-          "code": "301717.SZ",
-          "name": "����Ӧ��",
-          "day_change_pct": 2.4993,
-          "change_5d_pct": -3.8314,
-          "turnover_amount": 20048.0,
-          "turnover_vs_20d": 0.7339,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
           "code": "600171.SH",
           "name": "�Ϻ�����",
           "day_change_pct": 3.2098,
@@ -1492,36 +1516,12 @@
           "quote_status": "ok"
         },
         {
-          "code": "600206.SH",
-          "name": "�����²�",
-          "day_change_pct": 3.3421,
-          "change_5d_pct": -4.9956,
-          "turnover_amount": 635524.0,
-          "turnover_vs_20d": 0.68,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
           "code": "600877.SH",
           "name": "���оƬ",
           "day_change_pct": 6.0354,
           "change_5d_pct": 4.9434,
           "turnover_amount": 137881.0,
           "turnover_vs_20d": 1.0573,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
-          "code": "603068.SH",
-          "name": "��ͨ����",
-          "day_change_pct": 10.0135,
-          "change_5d_pct": 1.7204,
-          "turnover_amount": 65489.0,
-          "turnover_vs_20d": 0.7039,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -1588,36 +1588,24 @@
           "quote_status": "ok"
         },
         {
-          "code": "605111.SH",
-          "name": "�½���",
-          "day_change_pct": 8.156,
-          "change_5d_pct": -1.6922,
-          "turnover_amount": 294784.0,
-          "turnover_vs_20d": 1.5694,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
-          "code": "605358.SH",
-          "name": "����΢",
-          "day_change_pct": 4.9303,
-          "change_5d_pct": -2.0347,
-          "turnover_amount": 294329.0,
-          "turnover_vs_20d": 0.9675,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
           "code": "688008.SH",
           "name": "����Ƽ�",
           "day_change_pct": 4.1562,
           "change_5d_pct": -4.7682,
           "turnover_amount": 25228763.0,
           "turnover_vs_20d": 0.7188,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
+          "code": "688012.SH",
+          "name": "��΢��˾",
+          "day_change_pct": -0.364,
+          "change_5d_pct": -1.7831,
+          "turnover_amount": 24861274.0,
+          "turnover_vs_20d": 1.0348,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -1756,6 +1744,18 @@
           "quote_status": "ok"
         },
         {
+          "code": "688123.SH",
+          "name": "�۳��ɷ�",
+          "day_change_pct": 5.5246,
+          "change_5d_pct": -4.5283,
+          "turnover_amount": 6455373.0,
+          "turnover_vs_20d": 0.7494,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
           "code": "688126.SH",
           "name": "�����ҵ",
           "day_change_pct": 7.3759,
@@ -1828,18 +1828,6 @@
           "quote_status": "ok"
         },
         {
-          "code": "688200.SH",
-          "name": "������",
-          "day_change_pct": 4.4764,
-          "change_5d_pct": 8.3143,
-          "turnover_amount": 6847031.0,
-          "turnover_vs_20d": 0.9073,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
           "code": "688209.SH",
           "name": "Ӣ��о",
           "day_change_pct": 3.7597,
@@ -1858,6 +1846,18 @@
           "change_5d_pct": -4.2983,
           "turnover_amount": 8950977.0,
           "turnover_vs_20d": 0.9478,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
+          "code": "688216.SH",
+          "name": "���ɿƼ�",
+          "day_change_pct": 4.643,
+          "change_5d_pct": -2.4727,
+          "turnover_amount": 3162652.0,
+          "turnover_vs_20d": 0.6929,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -1894,18 +1894,6 @@
           "change_5d_pct": 2.6147,
           "turnover_amount": 5073034.0,
           "turnover_vs_20d": 0.8453,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
-          "code": "688262.SH",
-          "name": "��о�Ƽ�",
-          "day_change_pct": 0.8457,
-          "change_5d_pct": 37.464,
-          "turnover_amount": 60178653.0,
-          "turnover_vs_20d": 3.4076,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -1978,6 +1966,18 @@
           "change_5d_pct": 8.767,
           "turnover_amount": 9926259.0,
           "turnover_vs_20d": 0.903,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
+          "code": "688362.SH",
+          "name": "�������",
+          "day_change_pct": 4.6064,
+          "change_5d_pct": -3.5247,
+          "turnover_amount": 18546395.0,
+          "turnover_vs_20d": 0.8158,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -2202,35 +2202,35 @@
         {
           "code": "688536.SH",
           "name": "˼����",
-          "day_change_pct": null,
-          "change_5d_pct": null,
-          "turnover_amount": null,
-          "turnover_vs_20d": null,
+          "day_change_pct": -0.0713,
+          "change_5d_pct": -8.5277,
+          "turnover_amount": 5833070.0,
+          "turnover_vs_20d": 1.6263,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
-          "quote_status": "no_data"
+          "quote_status": "ok"
         },
         {
           "code": "688582.SH",
           "name": "о������",
-          "day_change_pct": null,
-          "change_5d_pct": null,
-          "turnover_amount": null,
-          "turnover_vs_20d": null,
+          "day_change_pct": 5.9842,
+          "change_5d_pct": -3.0303,
+          "turnover_amount": 5033462.0,
+          "turnover_vs_20d": 0.7462,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
-          "quote_status": "no_data"
+          "quote_status": "ok"
         },
         {
           "code": "688584.SH",
           "name": "�Ϻ��Ͼ�",
-          "day_change_pct": 7.31,
-          "change_5d_pct": -0.572,
-          "turnover_amount": 174049818.0,
-          "turnover_vs_20d": 1.073,
-          "data_source": "eastmoney",
+          "day_change_pct": 7.3144,
+          "change_5d_pct": -0.5564,
+          "turnover_amount": 9118660.0,
+          "turnover_vs_20d": 1.0699,
+          "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
           "quote_status": "ok"
@@ -2238,62 +2238,62 @@
         {
           "code": "688591.SH",
           "name": "̩��΢",
-          "day_change_pct": null,
-          "change_5d_pct": null,
-          "turnover_amount": null,
-          "turnover_vs_20d": null,
+          "day_change_pct": 8.0639,
+          "change_5d_pct": -0.2808,
+          "turnover_amount": 6678029.0,
+          "turnover_vs_20d": 0.974,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
-          "quote_status": "no_data"
+          "quote_status": "ok"
         },
         {
           "code": "688593.SH",
           "name": "����΢",
-          "day_change_pct": null,
-          "change_5d_pct": null,
-          "turnover_amount": null,
-          "turnover_vs_20d": null,
+          "day_change_pct": 8.0191,
+          "change_5d_pct": 5.4029,
+          "turnover_amount": 12115356.0,
+          "turnover_vs_20d": 0.9507,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
-          "quote_status": "no_data"
+          "quote_status": "ok"
         },
         {
           "code": "688605.SH",
           "name": "�ȷ澫��",
-          "day_change_pct": null,
-          "change_5d_pct": null,
-          "turnover_amount": null,
-          "turnover_vs_20d": null,
+          "day_change_pct": 4.5893,
+          "change_5d_pct": -1.1576,
+          "turnover_amount": 4342198.0,
+          "turnover_vs_20d": 0.9898,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
-          "quote_status": "no_data"
+          "quote_status": "ok"
         },
         {
           "code": "688608.SH",
           "name": "�����Ƽ�",
-          "day_change_pct": null,
-          "change_5d_pct": null,
-          "turnover_amount": null,
-          "turnover_vs_20d": null,
+          "day_change_pct": 9.2943,
+          "change_5d_pct": -1.0825,
+          "turnover_amount": 8491005.0,
+          "turnover_vs_20d": 1.0196,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
-          "quote_status": "no_data"
+          "quote_status": "ok"
         },
         {
           "code": "688620.SH",
           "name": "����΢",
-          "day_change_pct": null,
-          "change_5d_pct": null,
-          "turnover_amount": null,
-          "turnover_vs_20d": null,
+          "day_change_pct": 6.5766,
+          "change_5d_pct": -2.3121,
+          "turnover_amount": 11539692.0,
+          "turnover_vs_20d": 0.8424,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
-          "quote_status": "no_data"
+          "quote_status": "ok"
         },
         {
           "code": "688652.SH",
@@ -2310,50 +2310,50 @@
         {
           "code": "688653.SH",
           "name": "��ϣͨ��",
-          "day_change_pct": null,
-          "change_5d_pct": null,
-          "turnover_amount": null,
-          "turnover_vs_20d": null,
+          "day_change_pct": 5.0314,
+          "change_5d_pct": -1.5993,
+          "turnover_amount": 8790393.0,
+          "turnover_vs_20d": 0.888,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
-          "quote_status": "no_data"
+          "quote_status": "ok"
         },
         {
           "code": "688661.SH",
           "name": "����΢��",
-          "day_change_pct": null,
-          "change_5d_pct": null,
-          "turnover_amount": null,
-          "turnover_vs_20d": null,
+          "day_change_pct": 4.7875,
+          "change_5d_pct": -11.943,
+          "turnover_amount": 5382031.0,
+          "turnover_vs_20d": 0.7287,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
-          "quote_status": "no_data"
+          "quote_status": "ok"
         },
         {
           "code": "688689.SH",
           "name": "����΢��",
-          "day_change_pct": null,
-          "change_5d_pct": null,
-          "turnover_amount": null,
-          "turnover_vs_20d": null,
+          "day_change_pct": 6.0168,
+          "change_5d_pct": -3.5179,
+          "turnover_amount": 3624517.0,
+          "turnover_vs_20d": 0.8083,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
-          "quote_status": "no_data"
+          "quote_status": "ok"
         },
         {
           "code": "688709.SH",
           "name": "�ɶ���΢",
-          "day_change_pct": null,
-          "change_5d_pct": null,
-          "turnover_amount": null,
-          "turnover_vs_20d": null,
+          "day_change_pct": 2.973,
+          "change_5d_pct": 12.7219,
+          "turnover_amount": 18322993.0,
+          "turnover_vs_20d": 2.8224,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
-          "quote_status": "no_data"
+          "quote_status": "ok"
         },
         {
           "code": "688720.SH",
@@ -2368,52 +2368,52 @@
           "quote_status": "ok"
         },
         {
-          "code": "688728.SH",
-          "name": "���΢",
-          "day_change_pct": null,
-          "change_5d_pct": null,
-          "turnover_amount": null,
-          "turnover_vs_20d": null,
+          "code": "688766.SH",
+          "name": "��Ƚ�ɷ�",
+          "day_change_pct": 3.9594,
+          "change_5d_pct": -5.1413,
+          "turnover_amount": 7844272.0,
+          "turnover_vs_20d": 0.7188,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
-          "quote_status": "no_data"
+          "quote_status": "ok"
         },
         {
           "code": "688797.SH",
           "name": "�鱦�Ƽ�",
-          "day_change_pct": null,
-          "change_5d_pct": null,
-          "turnover_amount": null,
-          "turnover_vs_20d": null,
+          "day_change_pct": 2.9868,
+          "change_5d_pct": -4.5097,
+          "turnover_amount": 2026814.0,
+          "turnover_vs_20d": 0.6674,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
-          "quote_status": "no_data"
+          "quote_status": "ok"
         },
         {
           "code": "688798.SH",
           "name": "��Ϊ����",
-          "day_change_pct": null,
-          "change_5d_pct": null,
-          "turnover_amount": null,
-          "turnover_vs_20d": null,
+          "day_change_pct": 1.9388,
+          "change_5d_pct": -5.9197,
+          "turnover_amount": 4468114.0,
+          "turnover_vs_20d": 0.7143,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
-          "quote_status": "no_data"
+          "quote_status": "ok"
         },
         {
           "code": "688807.SH",
           "name": "��Ѹ�ɷ�",
-          "day_change_pct": null,
-          "change_5d_pct": null,
-          "turnover_amount": null,
-          "turnover_vs_20d": null,
+          "day_change_pct": 2.4201,
+          "change_5d_pct": -9.5043,
+          "turnover_amount": 1452553.0,
+          "turnover_vs_20d": 0.8088,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
-          "quote_status": "no_data"
+          "quote_status": "ok"
         },
         {
           "code": "920138.BJ",

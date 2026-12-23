@@ -1,6 +1,6 @@
 {
   "ai_compute": {
-    "updated_at": "2026-12-22T23:47:09+08:00",
+    "updated_at": "2026-12-23T23:09:40+08:00",
     "provider_board": {
       "source": "eastmoney",
       "code": "BK1137",
@@ -9,58 +9,82 @@
     },
     "members": [
       {
-        "code": "002559.SZ",
-        "name": "亚威股份",
+        "code": "603335.SH",
+        "name": "迪生力",
         "source": "provider",
-        "market_cap": 4149849167.0
+        "market_cap": 2534616032.0
       },
       {
-        "code": "301269.SZ",
-        "name": "华大九天",
+        "code": "603776.SH",
+        "name": "永安行",
         "source": "provider",
-        "market_cap": 54129844792.0
+        "market_cap": 5216531428.0
       },
       {
-        "code": "688206.SH",
-        "name": "概伦电子",
+        "code": "603650.SH",
+        "name": "彤程新材",
         "source": "provider",
-        "market_cap": 12438131009.0
+        "market_cap": 30500287346.0
       },
       {
-        "code": "002077.SZ",
-        "name": "大港股份",
+        "code": "002119.SZ",
+        "name": "康强电子",
         "source": "provider",
-        "market_cap": 8461481320.0
+        "market_cap": 8481418400.0
       },
       {
-        "code": "600171.SH",
-        "name": "上海贝岭",
+        "code": "603078.SH",
+        "name": "江化微",
         "source": "provider",
-        "market_cap": 17836510303.0
+        "market_cap": 10026568448.0
       },
       {
-        "code": "300487.SZ",
-        "name": "蓝晓科技",
+        "code": "603690.SH",
+        "name": "至纯科技",
         "source": "provider",
-        "market_cap": 19765948464.0
-      },
-      {
-        "code": "920139.BJ",
-        "name": "华岭股份",
-        "source": "provider",
-        "market_cap": 3554837341.0
-      },
-      {
-        "code": "688122.SH",
-        "name": "西部超导",
-        "source": "provider",
-        "market_cap": 31105936116.0
+        "market_cap": 8019271395.0
       },
       {
         "code": "002415.SZ",
         "name": "海康威视",
         "source": "provider",
-        "market_cap": 325207068875.0
+        "market_cap": 328735045421.0
+      },
+      {
+        "code": "300786.SZ",
+        "name": "国林科技",
+        "source": "provider",
+        "market_cap": 1723781623.0
+      },
+      {
+        "code": "688835.SH",
+        "name": "高凯技术",
+        "source": "provider",
+        "market_cap": 5196633126.0
+      },
+      {
+        "code": "603137.SH",
+        "name": "恒尚节能",
+        "source": "provider",
+        "market_cap": 2315936008.0
+      },
+      {
+        "code": "301265.SZ",
+        "name": "华新科技",
+        "source": "provider",
+        "market_cap": 5568992947.0
+      },
+      {
+        "code": "300487.SZ",
+        "name": "蓝晓科技",
+        "source": "provider",
+        "market_cap": 19842954653.0
+      },
+      {
+        "code": "002174.SZ",
+        "name": "游族网络",
+        "source": "provider",
+        "market_cap": 9253997947.0
       },
       {
         "code": "301611.SZ",
@@ -69,549 +93,525 @@
         "market_cap": 11494951657.0
       },
       {
-        "code": "600141.SH",
-        "name": "兴发集团",
+        "code": "600605.SH",
+        "name": "汇通能源",
         "source": "provider",
-        "market_cap": 25203168253.0
+        "market_cap": 4534087789.0
       },
       {
-        "code": "688126.SH",
-        "name": "沪硅产业",
+        "code": "688826.SH",
+        "name": "频准激光",
         "source": "provider",
-        "market_cap": 74298065374.0
+        "market_cap": 3916367622.0
+      },
+      {
+        "code": "300666.SZ",
+        "name": "江丰电子",
+        "source": "provider",
+        "market_cap": 47560439575.0
       },
       {
         "code": "300236.SZ",
         "name": "上海新阳",
         "source": "provider",
-        "market_cap": 20567994023.0
-      },
-      {
-        "code": "688797.SH",
-        "name": "臻宝科技",
-        "source": "provider",
-        "market_cap": 5926409621.0
-      },
-      {
-        "code": "600605.SH",
-        "name": "汇通能源",
-        "source": "provider",
-        "market_cap": 4538213438.0
-      },
-      {
-        "code": "301563.SZ",
-        "name": "云汉芯城",
-        "source": "provider",
-        "market_cap": 4500565760.0
-      },
-      {
-        "code": "688981.SH",
-        "name": "中芯国际",
-        "source": "provider",
-        "market_cap": 231768804358.0
-      },
-      {
-        "code": "301265.SZ",
-        "name": "华新科技",
-        "source": "provider",
-        "market_cap": 5534842311.0
-      },
-      {
-        "code": "300316.SZ",
-        "name": "晶盛机电",
-        "source": "provider",
-        "market_cap": 38436845064.0
-      },
-      {
-        "code": "688439.SH",
-        "name": "振华风光",
-        "source": "provider",
-        "market_cap": 6640000000.0
-      },
-      {
-        "code": "300037.SZ",
-        "name": "新宙邦",
-        "source": "provider",
-        "market_cap": 28601653304.0
-      },
-      {
-        "code": "002174.SZ",
-        "name": "游族网络",
-        "source": "provider",
-        "market_cap": 9234412766.0
-      },
-      {
-        "code": "688053.SH",
-        "name": "思科瑞",
-        "source": "provider",
-        "market_cap": 2718000000.0
-      },
-      {
-        "code": "300151.SZ",
-        "name": "昌红科技",
-        "source": "provider",
-        "market_cap": 6171501109.0
-      },
-      {
-        "code": "002049.SZ",
-        "name": "紫光国微",
-        "source": "provider",
-        "market_cap": 44214227098.0
-      },
-      {
-        "code": "688120.SH",
-        "name": "华海清科",
-        "source": "provider",
-        "market_cap": 107525719769.0
-      },
-      {
-        "code": "300650.SZ",
-        "name": "太龙股份",
-        "source": "provider",
-        "market_cap": 1645535994.0
-      },
-      {
-        "code": "300538.SZ",
-        "name": "同益股份",
-        "source": "provider",
-        "market_cap": 1284680645.0
+        "market_cap": 20470449336.0
       },
       {
         "code": "300655.SZ",
         "name": "晶瑞电材",
         "source": "provider",
-        "market_cap": 11517732679.0
+        "market_cap": 11461658031.0
       },
       {
-        "code": "300184.SZ",
-        "name": "力源信息",
+        "code": "301583.SZ",
+        "name": "托伦斯",
         "source": "provider",
-        "market_cap": 9740410088.0
+        "market_cap": 3473154168.0
       },
       {
-        "code": "688003.SH",
-        "name": "天准科技",
+        "code": "603203.SH",
+        "name": "快克智能",
         "source": "provider",
-        "market_cap": 11050002829.0
+        "market_cap": 12325160151.0
       },
       {
-        "code": "300455.SZ",
-        "name": "航天智装",
+        "code": "300037.SZ",
+        "name": "新宙邦",
         "source": "provider",
-        "market_cap": 10212028195.0
-      },
-      {
-        "code": "000670.SZ",
-        "name": "盈方微",
-        "source": "provider",
-        "market_cap": 5029617958.0
-      },
-      {
-        "code": "688396.SH",
-        "name": "华润微",
-        "source": "provider",
-        "market_cap": 62239952465.0
-      },
-      {
-        "code": "002413.SZ",
-        "name": "雷科防务",
-        "source": "provider",
-        "market_cap": 8264846571.0
-      },
-      {
-        "code": "001287.SZ",
-        "name": "中电港",
-        "source": "provider",
-        "market_cap": 14255725820.0
-      },
-      {
-        "code": "300661.SZ",
-        "name": "圣邦股份",
-        "source": "provider",
-        "market_cap": 42594927678.0
-      },
-      {
-        "code": "603938.SH",
-        "name": "三孚股份",
-        "source": "provider",
-        "market_cap": 10587219832.0
-      },
-      {
-        "code": "605589.SH",
-        "name": "圣泉集团",
-        "source": "provider",
-        "market_cap": 22090269998.0
-      },
-      {
-        "code": "002185.SZ",
-        "name": "华天科技",
-        "source": "provider",
-        "market_cap": 44123400470.0
-      },
-      {
-        "code": "002654.SZ",
-        "name": "万润科技",
-        "source": "provider",
-        "market_cap": 7455039238.0
-      },
-      {
-        "code": "001298.SZ",
-        "name": "好上好",
-        "source": "provider",
-        "market_cap": 6200923999.0
-      },
-      {
-        "code": "603335.SH",
-        "name": "迪生力",
-        "source": "provider",
-        "market_cap": 2303417948.0
-      },
-      {
-        "code": "603690.SH",
-        "name": "至纯科技",
-        "source": "provider",
-        "market_cap": 7866085695.0
-      },
-      {
-        "code": "603078.SH",
-        "name": "江化微",
-        "source": "provider",
-        "market_cap": 9610080220.0
-      },
-      {
-        "code": "002935.SZ",
-        "name": "天奥电子",
-        "source": "provider",
-        "market_cap": 6081081436.0
-      },
-      {
-        "code": "688525.SH",
-        "name": "佰维存储",
-        "source": "provider",
-        "market_cap": 65201649217.0
-      },
-      {
-        "code": "301099.SZ",
-        "name": "雅创电子",
-        "source": "provider",
-        "market_cap": 4152878543.0
-      },
-      {
-        "code": "603688.SH",
-        "name": "石英股份",
-        "source": "provider",
-        "market_cap": 16429102505.0
-      },
-      {
-        "code": "605358.SH",
-        "name": "立昂微",
-        "source": "provider",
-        "market_cap": 21729690356.0
-      },
-      {
-        "code": "300054.SZ",
-        "name": "鼎龙股份",
-        "source": "provider",
-        "market_cap": 43747676493.0
-      },
-      {
-        "code": "688035.SH",
-        "name": "德邦科技",
-        "source": "provider",
-        "market_cap": 7604150400.0
-      },
-      {
-        "code": "300842.SZ",
-        "name": "帝科股份",
-        "source": "provider",
-        "market_cap": 4754103093.0
-      },
-      {
-        "code": "603650.SH",
-        "name": "彤程新材",
-        "source": "provider",
-        "market_cap": 28424222544.0
-      },
-      {
-        "code": "300751.SZ",
-        "name": "迈为股份",
-        "source": "provider",
-        "market_cap": 24202568953.0
-      },
-      {
-        "code": "688385.SH",
-        "name": "复旦微电",
-        "source": "provider",
-        "market_cap": 25966198495.0
-      },
-      {
-        "code": "000620.SZ",
-        "name": "盈新发展",
-        "source": "provider",
-        "market_cap": 10137643825.0
-      },
-      {
-        "code": "002072.SZ",
-        "name": "凯瑞德",
-        "source": "provider",
-        "market_cap": 1918515996.0
-      },
-      {
-        "code": "603776.SH",
-        "name": "永安行",
-        "source": "provider",
-        "market_cap": 4834697050.0
-      },
-      {
-        "code": "000021.SZ",
-        "name": "深科技",
-        "source": "provider",
-        "market_cap": 38824115169.0
-      },
-      {
-        "code": "688380.SH",
-        "name": "中微半导",
-        "source": "provider",
-        "market_cap": 11158172550.0
-      },
-      {
-        "code": "301379.SZ",
-        "name": "天山电子",
-        "source": "provider",
-        "market_cap": 3350173035.0
-      },
-      {
-        "code": "300319.SZ",
-        "name": "麦捷科技",
-        "source": "provider",
-        "market_cap": 11008183421.0
-      },
-      {
-        "code": "688783.SH",
-        "name": "西安奕材-U",
-        "source": "provider",
-        "market_cap": 46120542638.0
-      },
-      {
-        "code": "603991.SH",
-        "name": "领先股份",
-        "source": "provider",
-        "market_cap": 15299003739.0
-      },
-      {
-        "code": "688262.SH",
-        "name": "国芯科技",
-        "source": "provider",
-        "market_cap": 11350077061.0
-      },
-      {
-        "code": "688008.SH",
-        "name": "澜起科技",
-        "source": "provider",
-        "market_cap": 161926941495.0
-      },
-      {
-        "code": "300975.SZ",
-        "name": "商络电子",
-        "source": "provider",
-        "market_cap": 8431665981.0
-      },
-      {
-        "code": "688216.SH",
-        "name": "气派科技",
-        "source": "provider",
-        "market_cap": 2694290045.0
-      },
-      {
-        "code": "688012.SH",
-        "name": "中微公司",
-        "source": "provider",
-        "market_cap": 242305440397.0
-      },
-      {
-        "code": "688727.SH",
-        "name": "恒坤新材",
-        "source": "provider",
-        "market_cap": 7311383805.0
-      },
-      {
-        "code": "603353.SH",
-        "name": "和顺石油",
-        "source": "provider",
-        "market_cap": 3846334260.0
-      },
-      {
-        "code": "688170.SH",
-        "name": "德龙激光",
-        "source": "provider",
-        "market_cap": 4321269500.0
-      },
-      {
-        "code": "000034.SZ",
-        "name": "神州数码",
-        "source": "provider",
-        "market_cap": 19470959994.0
-      },
-      {
-        "code": "300786.SZ",
-        "name": "国林科技",
-        "source": "provider",
-        "market_cap": 1707644093.0
-      },
-      {
-        "code": "688432.SH",
-        "name": "有研硅",
-        "source": "provider",
-        "market_cap": 44235719941.0
-      },
-      {
-        "code": "301348.SZ",
-        "name": "蓝箭电子",
-        "source": "provider",
-        "market_cap": 3724462684.0
-      },
-      {
-        "code": "300706.SZ",
-        "name": "阿石创",
-        "source": "provider",
-        "market_cap": 3980646430.0
-      },
-      {
-        "code": "002183.SZ",
-        "name": "怡 亚 通",
-        "source": "provider",
-        "market_cap": 8959629614.0
-      },
-      {
-        "code": "688601.SH",
-        "name": "力芯微",
-        "source": "provider",
-        "market_cap": 4766144755.0
+        "market_cap": 28262100633.0
       },
       {
         "code": "300398.SZ",
         "name": "飞凯材料",
         "source": "provider",
-        "market_cap": 15459933579.0
+        "market_cap": 15261000610.0
       },
       {
-        "code": "301592.SZ",
-        "name": "六九一二",
+        "code": "300054.SZ",
+        "name": "鼎龙股份",
         "source": "provider",
-        "market_cap": 1962107616.0
+        "market_cap": 43154687101.0
       },
       {
-        "code": "603283.SH",
-        "name": "赛腾股份",
+        "code": "002183.SZ",
+        "name": "怡 亚 通",
         "source": "provider",
-        "market_cap": 13212683588.0
+        "market_cap": 8829779909.0
       },
       {
-        "code": "002371.SZ",
-        "name": "北方华创",
+        "code": "600641.SH",
+        "name": "先导基电",
         "source": "provider",
-        "market_cap": 384026401890.0
+        "market_cap": 27146474766.0
       },
       {
-        "code": "002156.SZ",
-        "name": "通富微电",
+        "code": "600141.SH",
+        "name": "兴发集团",
         "source": "provider",
-        "market_cap": 61138150024.0
-      },
-      {
-        "code": "688416.SH",
-        "name": "恒烁股份",
-        "source": "provider",
-        "market_cap": 4646794399.0
-      },
-      {
-        "code": "600667.SH",
-        "name": "太极实业",
-        "source": "provider",
-        "market_cap": 23780834564.0
-      },
-      {
-        "code": "300302.SZ",
-        "name": "同有科技",
-        "source": "provider",
-        "market_cap": 7628659163.0
-      },
-      {
-        "code": "000062.SZ",
-        "name": "深圳华强",
-        "source": "provider",
-        "market_cap": 22138504195.0
-      },
-      {
-        "code": "920186.BJ",
-        "name": "中科仪",
-        "source": "provider",
-        "market_cap": 6579656757.0
-      },
-      {
-        "code": "300131.SZ",
-        "name": "英唐智控",
-        "source": "provider",
-        "market_cap": 9449017300.0
-      },
-      {
-        "code": "300671.SZ",
-        "name": "富满微",
-        "source": "provider",
-        "market_cap": 7499730362.0
-      },
-      {
-        "code": "300604.SZ",
-        "name": "长川科技",
-        "source": "provider",
-        "market_cap": 98705733846.0
-      },
-      {
-        "code": "688135.SH",
-        "name": "利扬芯片",
-        "source": "provider",
-        "market_cap": 6065364545.0
-      },
-      {
-        "code": "603137.SH",
-        "name": "恒尚节能",
-        "source": "provider",
-        "market_cap": 2301301342.0
-      },
-      {
-        "code": "688110.SH",
-        "name": "东芯股份",
-        "source": "provider",
-        "market_cap": 28956554308.0
-      },
-      {
-        "code": "600584.SH",
-        "name": "长电科技",
-        "source": "provider",
-        "market_cap": 93103240077.0
+        "market_cap": 24832357519.0
       },
       {
         "code": "688019.SH",
         "name": "安集科技",
         "source": "provider",
-        "market_cap": 51478415488.0
+        "market_cap": 50695152546.0
       },
       {
-        "code": "603459.SH",
-        "name": "红板科技",
+        "code": "688347.SH",
+        "name": "华虹宏力",
         "source": "provider",
-        "market_cap": 4166955935.0
+        "market_cap": 68502000000.0
       },
       {
-        "code": "603316.SH",
-        "name": "诚邦股份",
+        "code": "301666.SZ",
+        "name": "大普微-UW",
         "source": "provider",
-        "market_cap": 3625702080.0
+        "market_cap": 9079232883.0
+      },
+      {
+        "code": "300184.SZ",
+        "name": "力源信息",
+        "source": "provider",
+        "market_cap": 9561975851.0
+      },
+      {
+        "code": "688449.SH",
+        "name": "联芸科技",
+        "source": "provider",
+        "market_cap": 10482389841.0
+      },
+      {
+        "code": "000062.SZ",
+        "name": "深圳华强",
+        "source": "provider",
+        "market_cap": 21710151825.0
+      },
+      {
+        "code": "002049.SZ",
+        "name": "紫光国微",
+        "source": "provider",
+        "market_cap": 43354388935.0
+      },
+      {
+        "code": "605589.SH",
+        "name": "圣泉集团",
+        "source": "provider",
+        "market_cap": 21658621044.0
+      },
+      {
+        "code": "300706.SZ",
+        "name": "阿石创",
+        "source": "provider",
+        "market_cap": 3896411991.0
+      },
+      {
+        "code": "688122.SH",
+        "name": "西部超导",
+        "source": "provider",
+        "market_cap": 30443278329.0
+      },
+      {
+        "code": "300903.SZ",
+        "name": "科翔股份",
+        "source": "provider",
+        "market_cap": 20520577050.0
+      },
+      {
+        "code": "301379.SZ",
+        "name": "天山电子",
+        "source": "provider",
+        "market_cap": 3275821936.0
+      },
+      {
+        "code": "002185.SZ",
+        "name": "华天科技",
+        "source": "provider",
+        "market_cap": 43124380082.0
+      },
+      {
+        "code": "000670.SZ",
+        "name": "盈方微",
+        "source": "provider",
+        "market_cap": 4913422163.0
+      },
+      {
+        "code": "002409.SZ",
+        "name": "雅克科技",
+        "source": "provider",
+        "market_cap": 24730106077.0
+      },
+      {
+        "code": "001287.SZ",
+        "name": "中电港",
+        "source": "provider",
+        "market_cap": 13906171775.0
+      },
+      {
+        "code": "002371.SZ",
+        "name": "北方华创",
+        "source": "provider",
+        "market_cap": 374585395230.0
+      },
+      {
+        "code": "688596.SH",
+        "name": "正帆科技",
+        "source": "provider",
+        "market_cap": 15187825027.0
+      },
+      {
+        "code": "688825.SH",
+        "name": "长鑫科技",
+        "source": "provider",
+        "market_cap": 167603110501.0
+      },
+      {
+        "code": "688012.SH",
+        "name": "中微公司",
+        "source": "provider",
+        "market_cap": 236149526591.0
+      },
+      {
+        "code": "300151.SZ",
+        "name": "昌红科技",
+        "source": "provider",
+        "market_cap": 6012784274.0
+      },
+      {
+        "code": "688727.SH",
+        "name": "恒坤新材",
+        "source": "provider",
+        "market_cap": 7119424693.0
+      },
+      {
+        "code": "688396.SH",
+        "name": "华润微",
+        "source": "provider",
+        "market_cap": 60566407008.0
+      },
+      {
+        "code": "300316.SZ",
+        "name": "晶盛机电",
+        "source": "provider",
+        "market_cap": 37402338500.0
+      },
+      {
+        "code": "001298.SZ",
+        "name": "好上好",
+        "source": "provider",
+        "market_cap": 6029807830.0
+      },
+      {
+        "code": "000021.SZ",
+        "name": "深科技",
+        "source": "provider",
+        "market_cap": 37730701313.0
+      },
+      {
+        "code": "603986.SH",
+        "name": "兆易创新",
+        "source": "provider",
+        "market_cap": 138764914673.0
+      },
+      {
+        "code": "300661.SZ",
+        "name": "圣邦股份",
+        "source": "provider",
+        "market_cap": 41379829684.0
+      },
+      {
+        "code": "002935.SZ",
+        "name": "天奥电子",
+        "source": "provider",
+        "market_cap": 5906743265.0
+      },
+      {
+        "code": "600584.SH",
+        "name": "长电科技",
+        "source": "provider",
+        "market_cap": 90401224076.0
+      },
+      {
+        "code": "603283.SH",
+        "name": "赛腾股份",
+        "source": "provider",
+        "market_cap": 12828429983.0
+      },
+      {
+        "code": "600206.SH",
+        "name": "有研新材",
+        "source": "provider",
+        "market_cap": 31076972818.0
+      },
+      {
+        "code": "603688.SH",
+        "name": "石英股份",
+        "source": "provider",
+        "market_cap": 15941592045.0
+      },
+      {
+        "code": "000034.SZ",
+        "name": "神州数码",
+        "source": "provider",
+        "market_cap": 18885047984.0
+      },
+      {
+        "code": "301348.SZ",
+        "name": "蓝箭电子",
+        "source": "provider",
+        "market_cap": 3612245107.0
+      },
+      {
+        "code": "300751.SZ",
+        "name": "迈为股份",
+        "source": "provider",
+        "market_cap": 23450457248.0
+      },
+      {
+        "code": "688809.SH",
+        "name": "强一股份",
+        "source": "provider",
+        "market_cap": 10051176403.0
+      },
+      {
+        "code": "002413.SZ",
+        "name": "雷科防务",
+        "source": "provider",
+        "market_cap": 8005760471.0
+      },
+      {
+        "code": "688072.SH",
+        "name": "拓荆科技",
+        "source": "provider",
+        "market_cap": 155078166646.0
+      },
+      {
+        "code": "300975.SZ",
+        "name": "商络电子",
+        "source": "provider",
+        "market_cap": 8154731497.0
+      },
+      {
+        "code": "301099.SZ",
+        "name": "雅创电子",
+        "source": "provider",
+        "market_cap": 4014909156.0
+      },
+      {
+        "code": "688652.SH",
+        "name": "京仪装备",
+        "source": "provider",
+        "market_cap": 19120080000.0
+      },
+      {
+        "code": "920186.BJ",
+        "name": "中科仪",
+        "source": "provider",
+        "market_cap": 6357212845.0
+      },
+      {
+        "code": "688439.SH",
+        "name": "振华风光",
+        "source": "provider",
+        "market_cap": 6414000000.0
+      },
+      {
+        "code": "300538.SZ",
+        "name": "同益股份",
+        "source": "provider",
+        "market_cap": 1239367791.0
+      },
+      {
+        "code": "301132.SZ",
+        "name": "满坤科技",
+        "source": "provider",
+        "market_cap": 4285123761.0
+      },
+      {
+        "code": "002559.SZ",
+        "name": "亚威股份",
+        "source": "provider",
+        "market_cap": 4001457520.0
+      },
+      {
+        "code": "300650.SZ",
+        "name": "太龙股份",
+        "source": "provider",
+        "market_cap": 1585915125.0
+      },
+      {
+        "code": "688385.SH",
+        "name": "复旦微电",
+        "source": "provider",
+        "market_cap": 25022267308.0
+      },
+      {
+        "code": "688981.SH",
+        "name": "中芯国际",
+        "source": "provider",
+        "market_cap": 223266280244.0
+      },
+      {
+        "code": "300455.SZ",
+        "name": "航天智装",
+        "source": "provider",
+        "market_cap": 9823335081.0
+      },
+      {
+        "code": "920139.BJ",
+        "name": "华岭股份",
+        "source": "provider",
+        "market_cap": 3419414966.0
+      },
+      {
+        "code": "002156.SZ",
+        "name": "通富微电",
+        "source": "provider",
+        "market_cap": 58786099080.0
+      },
+      {
+        "code": "300302.SZ",
+        "name": "同有科技",
+        "source": "provider",
+        "market_cap": 7335106278.0
+      },
+      {
+        "code": "688709.SH",
+        "name": "成都华微",
+        "source": "provider",
+        "market_cap": 4235353394.0
+      },
+      {
+        "code": "002579.SZ",
+        "name": "中京电子",
+        "source": "provider",
+        "market_cap": 7934760295.0
+      },
+      {
+        "code": "688392.SH",
+        "name": "骄成超声",
+        "source": "provider",
+        "market_cap": 13450531099.0
+      },
+      {
+        "code": "600667.SH",
+        "name": "太极实业",
+        "source": "provider",
+        "market_cap": 22839640584.0
+      },
+      {
+        "code": "002654.SZ",
+        "name": "万润科技",
+        "source": "provider",
+        "market_cap": 7159204348.0
+      },
+      {
+        "code": "688035.SH",
+        "name": "德邦科技",
+        "source": "provider",
+        "market_cap": 7299756800.0
+      },
+      {
+        "code": "688216.SH",
+        "name": "气派科技",
+        "source": "provider",
+        "market_cap": 2585923489.0
+      },
+      {
+        "code": "300319.SZ",
+        "name": "麦捷科技",
+        "source": "provider",
+        "market_cap": 10564442694.0
+      },
+      {
+        "code": "688380.SH",
+        "name": "中微半导",
+        "source": "provider",
+        "market_cap": 10693749150.0
+      },
+      {
+        "code": "688123.SH",
+        "name": "聚辰股份",
+        "source": "provider",
+        "market_cap": 11550944761.0
+      },
+      {
+        "code": "300842.SZ",
+        "name": "帝科股份",
+        "source": "provider",
+        "market_cap": 4553738595.0
+      },
+      {
+        "code": "301592.SZ",
+        "name": "六九一二",
+        "source": "provider",
+        "market_cap": 1878718042.0
+      },
+      {
+        "code": "301308.SZ",
+        "name": "江波龙",
+        "source": "provider",
+        "market_cap": 49659484851.0
+      },
+      {
+        "code": "688120.SH",
+        "name": "华海清科",
+        "source": "provider",
+        "market_cap": 102847017380.0
+      },
+      {
+        "code": "600171.SH",
+        "name": "上海贝岭",
+        "source": "provider",
+        "market_cap": 17056694670.0
+      },
+      {
+        "code": "688135.SH",
+        "name": "利扬芯片",
+        "source": "provider",
+        "market_cap": 5797295013.0
+      },
+      {
+        "code": "605358.SH",
+        "name": "立昂微",
+        "source": "provider",
+        "market_cap": 20756719146.0
+      },
+      {
+        "code": "605178.SH",
+        "name": "时空科技",
+        "source": "provider",
+        "market_cap": 4896533600.0
+      },
+      {
+        "code": "300131.SZ",
+        "name": "英唐智控",
+        "source": "provider",
+        "market_cap": 9023864665.0
       }
     ]
   },
   "semiconductor": {
-    "updated_at": "2026-12-22T23:48:56+08:00",
+    "updated_at": "2026-12-23T23:11:38+08:00",
     "provider_board": {
       "source": "eastmoney",
       "code": "BK1036",
@@ -620,76 +620,64 @@
     },
     "members": [
       {
-        "code": "003026.SZ",
-        "name": "中晶科技",
+        "code": "003043.SZ",
+        "name": "华亚智能",
         "source": "provider",
-        "market_cap": 4183548738.0
+        "market_cap": 4450673534.0
       },
       {
-        "code": "688061.SH",
-        "name": "灿瑞科技",
+        "code": "301717.SZ",
+        "name": "超纯应材",
         "source": "provider",
-        "market_cap": 4939094919.0
+        "market_cap": 4351363590.0
       },
       {
-        "code": "688279.SH",
-        "name": "峰岹科技",
+        "code": "688795.SH",
+        "name": "摩尔线程-U",
         "source": "provider",
-        "market_cap": 21218972544.0
+        "market_cap": 85151037664.0
       },
       {
-        "code": "301629.SZ",
-        "name": "矽电股份",
+        "code": "002119.SZ",
+        "name": "康强电子",
         "source": "provider",
-        "market_cap": 3771852299.0
+        "market_cap": 8481418400.0
       },
       {
-        "code": "002077.SZ",
-        "name": "大港股份",
+        "code": "688702.SH",
+        "name": "盛科通信-U",
         "source": "provider",
-        "market_cap": 8461481320.0
+        "market_cap": 43166484529.0
       },
       {
-        "code": "688325.SH",
-        "name": "赛微微电",
+        "code": "301297.SZ",
+        "name": "富乐德",
         "source": "provider",
-        "market_cap": 9937371865.0
+        "market_cap": 16724746580.0
       },
       {
-        "code": "688486.SH",
-        "name": "龙迅股份",
+        "code": "603690.SH",
+        "name": "至纯科技",
         "source": "provider",
-        "market_cap": 8337797923.0
+        "market_cap": 8019271395.0
       },
       {
-        "code": "603068.SH",
-        "name": "博通集成",
+        "code": "300831.SZ",
+        "name": "ST派瑞",
         "source": "provider",
-        "market_cap": 5215412281.0
+        "market_cap": 2154775923.0
       },
       {
-        "code": "600171.SH",
-        "name": "上海贝岭",
+        "code": "688252.SH",
+        "name": "天德钰",
         "source": "provider",
-        "market_cap": 17836510303.0
+        "market_cap": 9149807398.0
       },
       {
-        "code": "688286.SH",
-        "name": "敏芯股份",
+        "code": "600745.SH",
+        "name": "*ST闻泰",
         "source": "provider",
-        "market_cap": 4949600335.0
-      },
-      {
-        "code": "920139.BJ",
-        "name": "华岭股份",
-        "source": "provider",
-        "market_cap": 3554837341.0
-      },
-      {
-        "code": "688049.SH",
-        "name": "炬芯科技",
-        "source": "provider",
-        "market_cap": 8712790218.0
+        "market_cap": 12057304607.0
       },
       {
         "code": "688815.SH",
@@ -704,520 +692,532 @@
         "market_cap": 11494951657.0
       },
       {
-        "code": "688045.SH",
-        "name": "必易微",
+        "code": "688498.SH",
+        "name": "源杰科技",
         "source": "provider",
-        "market_cap": 3990105089.0
+        "market_cap": 85661245941.0
       },
       {
-        "code": "688693.SH",
-        "name": "锴威特",
+        "code": "688041.SH",
+        "name": "海光信息",
         "source": "provider",
-        "market_cap": 2341267635.0
+        "market_cap": 420611051846.0
       },
       {
-        "code": "688608.SH",
-        "name": "恒玄科技",
+        "code": "300666.SZ",
+        "name": "江丰电子",
         "source": "provider",
-        "market_cap": 31432749544.0
-      },
-      {
-        "code": "688126.SH",
-        "name": "沪硅产业",
-        "source": "provider",
-        "market_cap": 74298065374.0
-      },
-      {
-        "code": "688797.SH",
-        "name": "臻宝科技",
-        "source": "provider",
-        "market_cap": 5926409621.0
-      },
-      {
-        "code": "300831.SZ",
-        "name": "ST派瑞",
-        "source": "provider",
-        "market_cap": 2116034233.0
-      },
-      {
-        "code": "603501.SH",
-        "name": "豪威集团",
-        "source": "provider",
-        "market_cap": 99316146803.0
-      },
-      {
-        "code": "688391.SH",
-        "name": "钜泉科技",
-        "source": "provider",
-        "market_cap": 2788839302.0
-      },
-      {
-        "code": "688981.SH",
-        "name": "中芯国际",
-        "source": "provider",
-        "market_cap": 231768804358.0
-      },
-      {
-        "code": "688252.SH",
-        "name": "天德钰",
-        "source": "provider",
-        "market_cap": 9043461850.0
-      },
-      {
-        "code": "688728.SH",
-        "name": "格科微",
-        "source": "provider",
-        "market_cap": 36721794485.0
-      },
-      {
-        "code": "301660.SZ",
-        "name": "粤芯半导-U",
-        "source": "provider",
-        "market_cap": 7011246218.0
-      },
-      {
-        "code": "688589.SH",
-        "name": "力合微",
-        "source": "provider",
-        "market_cap": 2355775277.0
-      },
-      {
-        "code": "603160.SH",
-        "name": "汇顶科技",
-        "source": "provider",
-        "market_cap": 26973132700.0
-      },
-      {
-        "code": "300327.SZ",
-        "name": "中颖电子",
-        "source": "provider",
-        "market_cap": 7050641864.0
-      },
-      {
-        "code": "688230.SH",
-        "name": "芯导科技",
-        "source": "provider",
-        "market_cap": 6121080000.0
+        "market_cap": 47560439575.0
       },
       {
         "code": "688256.SH",
         "name": "寒武纪",
         "source": "provider",
-        "market_cap": 565968607200.0
+        "market_cap": 562824337160.0
       },
       {
-        "code": "688702.SH",
-        "name": "盛科通信-U",
+        "code": "301583.SZ",
+        "name": "托伦斯",
         "source": "provider",
-        "market_cap": 41391746255.0
+        "market_cap": 3473154168.0
       },
       {
-        "code": "300458.SZ",
-        "name": "全志科技",
+        "code": "688325.SH",
+        "name": "赛微微电",
         "source": "provider",
-        "market_cap": 23249956787.0
-      },
-      {
-        "code": "688591.SH",
-        "name": "泰凌微",
-        "source": "provider",
-        "market_cap": 5735349295.0
-      },
-      {
-        "code": "688018.SH",
-        "name": "乐鑫科技",
-        "source": "provider",
-        "market_cap": 39728140715.0
-      },
-      {
-        "code": "688469.SH",
-        "name": "芯联集成-U",
-        "source": "provider",
-        "market_cap": 46776159106.0
-      },
-      {
-        "code": "300623.SZ",
-        "name": "捷捷微电",
-        "source": "provider",
-        "market_cap": 19421752207.0
-      },
-      {
-        "code": "688584.SH",
-        "name": "上海合晶",
-        "source": "provider",
-        "market_cap": 6855705593.0
-      },
-      {
-        "code": "688458.SH",
-        "name": "美芯晟",
-        "source": "provider",
-        "market_cap": 3665093629.0
-      },
-      {
-        "code": "002049.SZ",
-        "name": "紫光国微",
-        "source": "provider",
-        "market_cap": 44214227098.0
-      },
-      {
-        "code": "603290.SH",
-        "name": "斯达半导",
-        "source": "provider",
-        "market_cap": 15484354312.0
-      },
-      {
-        "code": "688120.SH",
-        "name": "华海清科",
-        "source": "provider",
-        "market_cap": 107525719769.0
-      },
-      {
-        "code": "688582.SH",
-        "name": "芯动联科",
-        "source": "provider",
-        "market_cap": 11721871624.0
-      },
-      {
-        "code": "688689.SH",
-        "name": "银河微电",
-        "source": "provider",
-        "market_cap": 4740196938.0
-      },
-      {
-        "code": "688249.SH",
-        "name": "晶合集成",
-        "source": "provider",
-        "market_cap": 54044181253.0
-      },
-      {
-        "code": "300456.SZ",
-        "name": "赛微电子",
-        "source": "provider",
-        "market_cap": 15160046714.0
-      },
-      {
-        "code": "300046.SZ",
-        "name": "台基股份",
-        "source": "provider",
-        "market_cap": 5338513043.0
-      },
-      {
-        "code": "688484.SH",
-        "name": "南芯科技",
-        "source": "provider",
-        "market_cap": 12159623587.0
-      },
-      {
-        "code": "688270.SH",
-        "name": "ST臻镭",
-        "source": "provider",
-        "market_cap": 14379698010.0
-      },
-      {
-        "code": "688396.SH",
-        "name": "华润微",
-        "source": "provider",
-        "market_cap": 62239952465.0
-      },
-      {
-        "code": "300661.SZ",
-        "name": "圣邦股份",
-        "source": "provider",
-        "market_cap": 42594927678.0
-      },
-      {
-        "code": "688259.SH",
-        "name": "创耀科技",
-        "source": "provider",
-        "market_cap": 2986858000.0
-      },
-      {
-        "code": "002185.SZ",
-        "name": "华天科技",
-        "source": "provider",
-        "market_cap": 44123400470.0
-      },
-      {
-        "code": "688620.SH",
-        "name": "安凯微",
-        "source": "provider",
-        "market_cap": 5017600000.0
-      },
-      {
-        "code": "003043.SZ",
-        "name": "华亚智能",
-        "source": "provider",
-        "market_cap": 4046331297.0
-      },
-      {
-        "code": "688173.SH",
-        "name": "希荻微",
-        "source": "provider",
-        "market_cap": 3851960458.0
-      },
-      {
-        "code": "603005.SH",
-        "name": "晶方科技",
-        "source": "provider",
-        "market_cap": 13282535482.0
-      },
-      {
-        "code": "603690.SH",
-        "name": "至纯科技",
-        "source": "provider",
-        "market_cap": 7866085695.0
-      },
-      {
-        "code": "300782.SZ",
-        "name": "卓胜微",
-        "source": "provider",
-        "market_cap": 23589479342.0
-      },
-      {
-        "code": "688209.SH",
-        "name": "英集芯",
-        "source": "provider",
-        "market_cap": 10974736440.0
-      },
-      {
-        "code": "688508.SH",
-        "name": "芯朋微",
-        "source": "provider",
-        "market_cap": 6687227473.0
-      },
-      {
-        "code": "688525.SH",
-        "name": "佰维存储",
-        "source": "provider",
-        "market_cap": 65201649217.0
-      },
-      {
-        "code": "688653.SH",
-        "name": "康希通信",
-        "source": "provider",
-        "market_cap": 5182900800.0
-      },
-      {
-        "code": "603893.SH",
-        "name": "瑞芯微",
-        "source": "provider",
-        "market_cap": 99063607500.0
-      },
-      {
-        "code": "688593.SH",
-        "name": "新相微",
-        "source": "provider",
-        "market_cap": 10684058829.0
-      },
-      {
-        "code": "605358.SH",
-        "name": "立昂微",
-        "source": "provider",
-        "market_cap": 21729690356.0
-      },
-      {
-        "code": "300613.SZ",
-        "name": "富瀚微",
-        "source": "provider",
-        "market_cap": 16851992815.0
-      },
-      {
-        "code": "688213.SH",
-        "name": "思特威-W",
-        "source": "provider",
-        "market_cap": 25325435227.0
-      },
-      {
-        "code": "688515.SH",
-        "name": "裕太微-U",
-        "source": "provider",
-        "market_cap": 5114459604.0
-      },
-      {
-        "code": "688595.SH",
-        "name": "芯海科技",
-        "source": "provider",
-        "market_cap": 3345202644.0
-      },
-      {
-        "code": "600460.SH",
-        "name": "士兰微",
-        "source": "provider",
-        "market_cap": 37275209328.0
-      },
-      {
-        "code": "603375.SH",
-        "name": "盛景微",
-        "source": "provider",
-        "market_cap": 2294837825.0
-      },
-      {
-        "code": "920526.BJ",
-        "name": "凯华材料",
-        "source": "provider",
-        "market_cap": 902815459.0
+        "market_cap": 9861765000.0
       },
       {
         "code": "688047.SH",
         "name": "龙芯中科",
         "source": "provider",
-        "market_cap": 33603800000.0
-      },
-      {
-        "code": "301536.SZ",
-        "name": "星宸科技",
-        "source": "provider",
-        "market_cap": 16389515401.0
-      },
-      {
-        "code": "688535.SH",
-        "name": "华海诚科",
-        "source": "provider",
-        "market_cap": 12307935629.0
-      },
-      {
-        "code": "688261.SH",
-        "name": "东微半导",
-        "source": "provider",
-        "market_cap": 6155555345.0
-      },
-      {
-        "code": "688729.SH",
-        "name": "屹唐股份",
-        "source": "provider",
-        "market_cap": 47954142748.0
-      },
-      {
-        "code": "688385.SH",
-        "name": "复旦微电",
-        "source": "provider",
-        "market_cap": 25966198495.0
-      },
-      {
-        "code": "300053.SZ",
-        "name": "航宇微",
-        "source": "provider",
-        "market_cap": 6536074911.0
-      },
-      {
-        "code": "920138.BJ",
-        "name": "杰理科技",
-        "source": "provider",
-        "market_cap": 2508800996.0
-      },
-      {
-        "code": "600360.SH",
-        "name": "华微电子",
-        "source": "provider",
-        "market_cap": 9132408341.0
+        "market_cap": 33315080000.0
       },
       {
         "code": "688352.SH",
         "name": "颀中科技",
         "source": "provider",
-        "market_cap": 16582759084.0
+        "market_cap": 16440009365.0
       },
       {
-        "code": "688512.SH",
-        "name": "慧智微-U",
+        "code": "688785.SH",
+        "name": "恒运昌",
         "source": "provider",
-        "market_cap": 3347946484.0
+        "market_cap": 3757094431.0
       },
       {
-        "code": "920012.BJ",
-        "name": "创达新材",
+        "code": "300480.SZ",
+        "name": "光力科技",
         "source": "provider",
-        "market_cap": 777496678.0
+        "market_cap": 6096819794.0
       },
       {
-        "code": "688380.SH",
-        "name": "中微半导",
+        "code": "688401.SH",
+        "name": "路维光电",
         "source": "provider",
-        "market_cap": 11158172550.0
+        "market_cap": 9031424790.0
       },
       {
-        "code": "688783.SH",
-        "name": "西安奕材-U",
+        "code": "688802.SH",
+        "name": "沐曦股份-U",
         "source": "provider",
-        "market_cap": 46120542638.0
+        "market_cap": 16955268182.0
+      },
+      {
+        "code": "688608.SH",
+        "name": "恒玄科技",
+        "source": "provider",
+        "market_cap": 31073721920.0
       },
       {
         "code": "600520.SH",
         "name": "三佳科技",
         "source": "provider",
-        "market_cap": 3295344000.0
+        "market_cap": 3254152200.0
       },
       {
-        "code": "603991.SH",
-        "name": "领先股份",
+        "code": "600641.SH",
+        "name": "先导基电",
         "source": "provider",
-        "market_cap": 15299003739.0
+        "market_cap": 27146474766.0
       },
       {
-        "code": "688262.SH",
-        "name": "国芯科技",
+        "code": "688052.SH",
+        "name": "纳芯微",
         "source": "provider",
-        "market_cap": 11350077061.0
+        "market_cap": 20286242581.0
       },
       {
-        "code": "688153.SH",
-        "name": "唯捷创芯",
+        "code": "688484.SH",
+        "name": "南芯科技",
         "source": "provider",
-        "market_cap": 8764743305.0
+        "market_cap": 11974866056.0
       },
       {
         "code": "688138.SH",
         "name": "清溢光电",
         "source": "provider",
-        "market_cap": 7778708000.0
+        "market_cap": 7659084000.0
       },
       {
-        "code": "300373.SZ",
-        "name": "扬杰科技",
+        "code": "688141.SH",
+        "name": "杰华特",
         "source": "provider",
-        "market_cap": 34052024442.0
+        "market_cap": 25290686154.0
       },
       {
-        "code": "688699.SH",
-        "name": "明微电子",
+        "code": "688002.SH",
+        "name": "睿创微纳",
         "source": "provider",
-        "market_cap": 4277111910.0
+        "market_cap": 55353861827.0
       },
       {
-        "code": "688008.SH",
-        "name": "澜起科技",
+        "code": "688347.SH",
+        "name": "华虹宏力",
         "source": "provider",
-        "market_cap": 161926941495.0
+        "market_cap": 68502000000.0
       },
       {
-        "code": "688216.SH",
-        "name": "气派科技",
+        "code": "688801.SH",
+        "name": "燧原科技-U",
         "source": "provider",
-        "market_cap": 2694290045.0
+        "market_cap": 6606293945.0
+      },
+      {
+        "code": "688409.SH",
+        "name": "富创精密",
+        "source": "provider",
+        "market_cap": 33897532350.0
+      },
+      {
+        "code": "688037.SH",
+        "name": "芯源微",
+        "source": "provider",
+        "market_cap": 56139417445.0
+      },
+      {
+        "code": "688449.SH",
+        "name": "联芸科技",
+        "source": "provider",
+        "market_cap": 10482389841.0
+      },
+      {
+        "code": "002049.SZ",
+        "name": "紫光国微",
+        "source": "provider",
+        "market_cap": 43354388935.0
+      },
+      {
+        "code": "300706.SZ",
+        "name": "阿石创",
+        "source": "provider",
+        "market_cap": 3896411991.0
+      },
+      {
+        "code": "603501.SH",
+        "name": "豪威集团",
+        "source": "provider",
+        "market_cap": 97165766785.0
+      },
+      {
+        "code": "688391.SH",
+        "name": "钜泉科技",
+        "source": "provider",
+        "market_cap": 2727558837.0
+      },
+      {
+        "code": "603893.SH",
+        "name": "瑞芯微",
+        "source": "provider",
+        "market_cap": 96883361438.0
+      },
+      {
+        "code": "600360.SH",
+        "name": "华微电子",
+        "source": "provider",
+        "market_cap": 8930746327.0
+      },
+      {
+        "code": "688721.SH",
+        "name": "龙图光罩",
+        "source": "provider",
+        "market_cap": 1572971831.0
+      },
+      {
+        "code": "600460.SH",
+        "name": "士兰微",
+        "source": "provider",
+        "market_cap": 36443173406.0
+      },
+      {
+        "code": "300327.SZ",
+        "name": "中颖电子",
+        "source": "provider",
+        "market_cap": 6891401034.0
+      },
+      {
+        "code": "002185.SZ",
+        "name": "华天科技",
+        "source": "provider",
+        "market_cap": 43124380082.0
+      },
+      {
+        "code": "688508.SH",
+        "name": "芯朋微",
+        "source": "provider",
+        "market_cap": 6528323058.0
+      },
+      {
+        "code": "920526.BJ",
+        "name": "凯华材料",
+        "source": "provider",
+        "market_cap": 881344789.0
+      },
+      {
+        "code": "688820.SH",
+        "name": "盛合晶微",
+        "source": "provider",
+        "market_cap": 23795704769.0
+      },
+      {
+        "code": "002409.SZ",
+        "name": "雅克科技",
+        "source": "provider",
+        "market_cap": 24730106077.0
+      },
+      {
+        "code": "688107.SH",
+        "name": "安路科技",
+        "source": "provider",
+        "market_cap": 10341913669.0
+      },
+      {
+        "code": "002371.SZ",
+        "name": "北方华创",
+        "source": "provider",
+        "market_cap": 374585395230.0
+      },
+      {
+        "code": "688018.SH",
+        "name": "乐鑫科技",
+        "source": "provider",
+        "market_cap": 38746070451.0
+      },
+      {
+        "code": "688220.SH",
+        "name": "翱捷科技-U",
+        "source": "provider",
+        "market_cap": 30439755693.0
+      },
+      {
+        "code": "688825.SH",
+        "name": "长鑫科技",
+        "source": "provider",
+        "market_cap": 167603110501.0
       },
       {
         "code": "688012.SH",
         "name": "中微公司",
         "source": "provider",
-        "market_cap": 242305440397.0
+        "market_cap": 236149526591.0
+      },
+      {
+        "code": "688469.SH",
+        "name": "芯联集成-U",
+        "source": "provider",
+        "market_cap": 45578576719.0
+      },
+      {
+        "code": "688535.SH",
+        "name": "华海诚科",
+        "source": "provider",
+        "market_cap": 11990999180.0
+      },
+      {
+        "code": "688270.SH",
+        "name": "ST臻镭",
+        "source": "provider",
+        "market_cap": 14002309560.0
       },
       {
         "code": "688727.SH",
         "name": "恒坤新材",
         "source": "provider",
-        "market_cap": 7311383805.0
+        "market_cap": 7119424693.0
+      },
+      {
+        "code": "603005.SH",
+        "name": "晶方科技",
+        "source": "provider",
+        "market_cap": 12930766519.0
+      },
+      {
+        "code": "688396.SH",
+        "name": "华润微",
+        "source": "provider",
+        "market_cap": 60566407008.0
+      },
+      {
+        "code": "688530.SH",
+        "name": "欧莱新材",
+        "source": "provider",
+        "market_cap": 2651593032.0
+      },
+      {
+        "code": "603986.SH",
+        "name": "兆易创新",
+        "source": "provider",
+        "market_cap": 138764914673.0
+      },
+      {
+        "code": "300661.SZ",
+        "name": "圣邦股份",
+        "source": "provider",
+        "market_cap": 41379829684.0
+      },
+      {
+        "code": "003026.SZ",
+        "name": "中晶科技",
+        "source": "provider",
+        "market_cap": 4063895207.0
+      },
+      {
+        "code": "920138.BJ",
+        "name": "杰理科技",
+        "source": "provider",
+        "market_cap": 2436515143.0
+      },
+      {
+        "code": "600584.SH",
+        "name": "长电科技",
+        "source": "provider",
+        "market_cap": 90401224076.0
+      },
+      {
+        "code": "600206.SH",
+        "name": "有研新材",
+        "source": "provider",
+        "market_cap": 31076972818.0
+      },
+      {
+        "code": "688605.SH",
+        "name": "先锋精科",
+        "source": "provider",
+        "market_cap": 6872434130.0
+      },
+      {
+        "code": "920012.BJ",
+        "name": "创达新材",
+        "source": "provider",
+        "market_cap": 754532641.0
       },
       {
         "code": "688798.SH",
         "name": "艾为电子",
         "source": "provider",
-        "market_cap": 8019743881.0
+        "market_cap": 7782192226.0
       },
       {
-        "code": "688711.SH",
-        "name": "宏微科技",
+        "code": "301348.SZ",
+        "name": "蓝箭电子",
         "source": "provider",
-        "market_cap": 3736514533.0
+        "market_cap": 3612245107.0
+      },
+      {
+        "code": "688049.SH",
+        "name": "炬芯科技",
+        "source": "provider",
+        "market_cap": 8445245953.0
+      },
+      {
+        "code": "688728.SH",
+        "name": "格科微",
+        "source": "provider",
+        "market_cap": 35587928550.0
+      },
+      {
+        "code": "603290.SH",
+        "name": "斯达半导",
+        "source": "provider",
+        "market_cap": 15005407380.0
+      },
+      {
+        "code": "600198.SH",
+        "name": "大唐电信",
+        "source": "provider",
+        "market_cap": 8957414652.0
+      },
+      {
+        "code": "920179.BJ",
+        "name": "凯德石英",
+        "source": "provider",
+        "market_cap": 2036399963.0
+      },
+      {
+        "code": "688809.SH",
+        "name": "强一股份",
+        "source": "provider",
+        "market_cap": 10051176403.0
+      },
+      {
+        "code": "688361.SH",
+        "name": "中科飞测",
+        "source": "provider",
+        "market_cap": 97870364538.0
+      },
+      {
+        "code": "300623.SZ",
+        "name": "捷捷微电",
+        "source": "provider",
+        "market_cap": 18807625655.0
+      },
+      {
+        "code": "300613.SZ",
+        "name": "富瀚微",
+        "source": "provider",
+        "market_cap": 16313555382.0
+      },
+      {
+        "code": "605111.SH",
+        "name": "新洁能",
+        "source": "provider",
+        "market_cap": 13627061523.0
+      },
+      {
+        "code": "688072.SH",
+        "name": "拓荆科技",
+        "source": "provider",
+        "market_cap": 155078166646.0
+      },
+      {
+        "code": "688653.SH",
+        "name": "康希通信",
+        "source": "provider",
+        "market_cap": 5013108800.0
+      },
+      {
+        "code": "688200.SH",
+        "name": "华峰测控",
+        "source": "provider",
+        "market_cap": 45213206516.0
+      },
+      {
+        "code": "688213.SH",
+        "name": "思特威-W",
+        "source": "provider",
+        "market_cap": 24479083922.0
+      },
+      {
+        "code": "688652.SH",
+        "name": "京仪装备",
+        "source": "provider",
+        "market_cap": 19120080000.0
+      },
+      {
+        "code": "603160.SH",
+        "name": "汇顶科技",
+        "source": "provider",
+        "market_cap": 26064554211.0
+      },
+      {
+        "code": "300046.SZ",
+        "name": "台基股份",
+        "source": "provider",
+        "market_cap": 5156383888.0
+      },
+      {
+        "code": "300053.SZ",
+        "name": "航宇微",
+        "source": "provider",
+        "market_cap": 6304299205.0
+      },
+      {
+        "code": "300782.SZ",
+        "name": "卓胜微",
+        "source": "provider",
+        "market_cap": 22745596137.0
+      },
+      {
+        "code": "688099.SH",
+        "name": "晶晨股份",
+        "source": "provider",
+        "market_cap": 35131326385.0
+      },
+      {
+        "code": "688512.SH",
+        "name": "慧智微-U",
+        "source": "provider",
+        "market_cap": 3226857511.0
+      },
+      {
+        "code": "688385.SH",
+        "name": "复旦微电",
+        "source": "provider",
+        "market_cap": 25022267308.0
+      },
+      {
+        "code": "688981.SH",
+        "name": "中芯国际",
+        "source": "provider",
+        "market_cap": 223266280244.0
+      },
+      {
+        "code": "688249.SH",
+        "name": "晶合集成",
+        "source": "provider",
+        "market_cap": 52035103883.0
+      },
+      {
+        "code": "688591.SH",
+        "name": "泰凌微",
+        "source": "provider",
+        "market_cap": 5519365583.0
+      },
+      {
+        "code": "920139.BJ",
+        "name": "华岭股份",
+        "source": "provider",
+        "market_cap": 3419414966.0
       }
     ]
   }

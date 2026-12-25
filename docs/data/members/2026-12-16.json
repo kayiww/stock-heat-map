@@ -7,6 +7,54 @@
       "board_name": "AI算力",
       "members": [
         {
+          "code": "000021.SZ",
+          "name": "深科技",
+          "day_change_pct": -0.2703,
+          "change_5d_pct": -2.3071,
+          "turnover_amount": 280493.0,
+          "turnover_vs_20d": 0.5701,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
+          "code": "000034.SZ",
+          "name": "神州数码",
+          "day_change_pct": -1.6895,
+          "change_5d_pct": -2.3962,
+          "turnover_amount": 1286042.0,
+          "turnover_vs_20d": 1.1701,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
+          "code": "000062.SZ",
+          "name": "深圳华强",
+          "day_change_pct": -0.8392,
+          "change_5d_pct": -12.4756,
+          "turnover_amount": 474657.0,
+          "turnover_vs_20d": 0.6194,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
+          "code": "000670.SZ",
+          "name": "盈方微",
+          "day_change_pct": -0.1618,
+          "change_5d_pct": 0.1623,
+          "turnover_amount": 183963.0,
+          "turnover_vs_20d": 0.6006,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
           "code": "000988.SZ",
           "name": "华工科技",
           "day_change_pct": -0.2876,
@@ -67,6 +115,18 @@
           "quote_status": "ok"
         },
         {
+          "code": "002119.SZ",
+          "name": "康强电子",
+          "day_change_pct": 1.0443,
+          "change_5d_pct": 3.252,
+          "turnover_amount": 607146.0,
+          "turnover_vs_20d": 1.2716,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
           "code": "002156.SZ",
           "name": "通富微电",
           "day_change_pct": 0.5877,
@@ -91,6 +151,18 @@
           "quote_status": "ok"
         },
         {
+          "code": "002183.SZ",
+          "name": "怡 亚 通",
+          "day_change_pct": -1.3774,
+          "change_5d_pct": -3.2432,
+          "turnover_amount": 219097.0,
+          "turnover_vs_20d": 0.3992,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
           "code": "002185.SZ",
           "name": "华天科技",
           "day_change_pct": -0.0728,
@@ -103,12 +175,36 @@
           "quote_status": "ok"
         },
         {
+          "code": "002371.SZ",
+          "name": "北方华创",
+          "day_change_pct": -0.3927,
+          "change_5d_pct": 4.6198,
+          "turnover_amount": 126562.0,
+          "turnover_vs_20d": 1.0499,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
           "code": "002409.SZ",
           "name": "雅克科技",
           "day_change_pct": -0.7187,
           "change_5d_pct": 0.4038,
           "turnover_amount": 179520.0,
           "turnover_vs_20d": 0.843,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
+          "code": "002413.SZ",
+          "name": "雷科防务",
+          "day_change_pct": -0.9404,
+          "change_5d_pct": -4.9624,
+          "turnover_amount": 233525.0,
+          "turnover_vs_20d": 0.4885,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -139,6 +235,30 @@
           "quote_status": "ok"
         },
         {
+          "code": "002579.SZ",
+          "name": "中京电子",
+          "day_change_pct": 5.958,
+          "change_5d_pct": 2.3545,
+          "turnover_amount": 1876824.0,
+          "turnover_vs_20d": 1.2269,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
+          "code": "002654.SZ",
+          "name": "万润科技",
+          "day_change_pct": 0.0,
+          "change_5d_pct": -0.11,
+          "turnover_amount": 158791.0,
+          "turnover_vs_20d": 0.546,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
           "code": "002916.SZ",
           "name": "深南电路",
           "day_change_pct": -3.159,
@@ -163,12 +283,12 @@
           "quote_status": "ok"
         },
         {
-          "code": "002975.SZ",
-          "name": "博杰股份",
-          "day_change_pct": 1.145,
-          "change_5d_pct": 1.6438,
-          "turnover_amount": 52871.0,
-          "turnover_vs_20d": 0.5846,
+          "code": "300037.SZ",
+          "name": "新宙邦",
+          "day_change_pct": 2.0079,
+          "change_5d_pct": 15.0788,
+          "turnover_amount": 106768.0,
+          "turnover_vs_20d": 0.7557,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -187,24 +307,12 @@
           "quote_status": "ok"
         },
         {
-          "code": "300131.SZ",
-          "name": "英唐智控",
-          "day_change_pct": 0.0,
-          "change_5d_pct": -1.4583,
-          "turnover_amount": 258215.0,
-          "turnover_vs_20d": 0.5603,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
-          "code": "300151.SZ",
-          "name": "昌红科技",
-          "day_change_pct": -0.904,
-          "change_5d_pct": 7.5414,
-          "turnover_amount": 127294.0,
-          "turnover_vs_20d": 1.0779,
+          "code": "300054.SZ",
+          "name": "鼎龙股份",
+          "day_change_pct": -0.2202,
+          "change_5d_pct": -1.5821,
+          "turnover_amount": 135116.0,
+          "turnover_vs_20d": 0.5832,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -271,6 +379,18 @@
           "quote_status": "ok"
         },
         {
+          "code": "300316.SZ",
+          "name": "晶盛机电",
+          "day_change_pct": 0.4183,
+          "change_5d_pct": -0.2238,
+          "turnover_amount": 58075.0,
+          "turnover_vs_20d": 0.5483,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
           "code": "300319.SZ",
           "name": "麦捷科技",
           "day_change_pct": 0.6792,
@@ -307,36 +427,24 @@
           "quote_status": "ok"
         },
         {
-          "code": "300475.SZ",
-          "name": "香农芯创",
-          "day_change_pct": -0.2067,
-          "change_5d_pct": -5.0354,
-          "turnover_amount": 236469.0,
-          "turnover_vs_20d": 0.6724,
+          "code": "300487.SZ",
+          "name": "蓝晓科技",
+          "day_change_pct": -2.4398,
+          "change_5d_pct": -0.8374,
+          "turnover_amount": 27660.0,
+          "turnover_vs_20d": 0.7293,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
           "quote_status": "ok"
         },
         {
-          "code": "300567.SZ",
-          "name": "精测电子",
-          "day_change_pct": -2.6594,
-          "change_5d_pct": 10.156,
-          "turnover_amount": 166559.0,
-          "turnover_vs_20d": 1.1963,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
-          "code": "300604.SZ",
-          "name": "长川科技",
-          "day_change_pct": -1.4161,
-          "change_5d_pct": -6.0936,
-          "turnover_amount": 170379.0,
-          "turnover_vs_20d": 0.6503,
+          "code": "300650.SZ",
+          "name": "太龙股份",
+          "day_change_pct": -0.8299,
+          "change_5d_pct": -0.6237,
+          "turnover_amount": 29720.0,
+          "turnover_vs_20d": 0.5329,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -379,18 +487,6 @@
           "quote_status": "ok"
         },
         {
-          "code": "300671.SZ",
-          "name": "富满微",
-          "day_change_pct": 1.0213,
-          "change_5d_pct": 2.1808,
-          "turnover_amount": 104102.0,
-          "turnover_vs_20d": 0.8059,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
           "code": "300672.SZ",
           "name": "国科微",
           "day_change_pct": 0.6972,
@@ -415,36 +511,12 @@
           "quote_status": "ok"
         },
         {
-          "code": "300842.SZ",
-          "name": "帝科股份",
-          "day_change_pct": -0.1319,
-          "change_5d_pct": -0.0,
-          "turnover_amount": 26136.0,
-          "turnover_vs_20d": 0.547,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
-          "code": "300857.SZ",
-          "name": "协创数据",
-          "day_change_pct": 0.9202,
-          "change_5d_pct": -4.0676,
-          "turnover_amount": 167662.0,
-          "turnover_vs_20d": 0.6087,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
-          "code": "300903.SZ",
-          "name": "科翔股份",
-          "day_change_pct": 1.2983,
-          "change_5d_pct": 3.7767,
-          "turnover_amount": 172890.0,
-          "turnover_vs_20d": 0.6563,
+          "code": "300786.SZ",
+          "name": "国林科技",
+          "day_change_pct": -1.642,
+          "change_5d_pct": -9.9248,
+          "turnover_amount": 94251.0,
+          "turnover_vs_20d": 0.3288,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -487,6 +559,30 @@
           "quote_status": "ok"
         },
         {
+          "code": "301265.SZ",
+          "name": "华新科技",
+          "day_change_pct": 1.3451,
+          "change_5d_pct": -8.9963,
+          "turnover_amount": 62803.0,
+          "turnover_vs_20d": 0.5952,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
+          "code": "301269.SZ",
+          "name": "华大九天",
+          "day_change_pct": -0.9822,
+          "change_5d_pct": -1.5863,
+          "turnover_amount": 48756.0,
+          "turnover_vs_20d": 0.4737,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
           "code": "301308.SZ",
           "name": "江波龙",
           "day_change_pct": 0.5434,
@@ -511,18 +607,6 @@
           "quote_status": "ok"
         },
         {
-          "code": "301379.SZ",
-          "name": "天山电子",
-          "day_change_pct": 0.0664,
-          "change_5d_pct": 1.5509,
-          "turnover_amount": 79274.0,
-          "turnover_vs_20d": 0.8637,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
           "code": "301563.SZ",
           "name": "云汉芯城",
           "day_change_pct": 0.5613,
@@ -535,24 +619,36 @@
           "quote_status": "ok"
         },
         {
-          "code": "301583.SZ",
-          "name": "托伦斯",
-          "day_change_pct": -2.3628,
-          "change_5d_pct": 16.6746,
-          "turnover_amount": 104566.0,
-          "turnover_vs_20d": 1.2064,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
           "code": "301592.SZ",
           "name": "六九一二",
           "day_change_pct": -0.9533,
           "change_5d_pct": -1.4778,
           "turnover_amount": 7909.0,
           "turnover_vs_20d": 0.583,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
+          "code": "301666.SZ",
+          "name": "大普微-UW",
+          "day_change_pct": -1.8776,
+          "change_5d_pct": -1.3254,
+          "turnover_amount": 33733.0,
+          "turnover_vs_20d": 0.6435,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
+          "code": "600141.SH",
+          "name": "兴发集团",
+          "day_change_pct": -0.9718,
+          "change_5d_pct": 2.5887,
+          "turnover_amount": 108840.0,
+          "turnover_vs_20d": 0.6357,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -595,30 +691,6 @@
           "quote_status": "ok"
         },
         {
-          "code": "600605.SH",
-          "name": "汇通能源",
-          "day_change_pct": -0.991,
-          "change_5d_pct": -1.9625,
-          "turnover_amount": 22575.0,
-          "turnover_vs_20d": 0.4363,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
-          "code": "600641.SH",
-          "name": "先导基电",
-          "day_change_pct": -1.9271,
-          "change_5d_pct": 6.4031,
-          "turnover_amount": 1044330.0,
-          "turnover_vs_20d": 1.187,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
           "code": "603019.SH",
           "name": "中科曙光",
           "day_change_pct": -0.135,
@@ -628,6 +700,18 @@
           "data_source": "tencent",
           "source": "include",
           "member_source": "include",
+          "quote_status": "ok"
+        },
+        {
+          "code": "603203.SH",
+          "name": "快克智能",
+          "day_change_pct": -0.8933,
+          "change_5d_pct": 9.1755,
+          "turnover_amount": 296632.0,
+          "turnover_vs_20d": 2.3317,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
           "quote_status": "ok"
         },
         {
@@ -703,12 +787,36 @@
           "quote_status": "ok"
         },
         {
+          "code": "603986.SH",
+          "name": "兆易创新",
+          "day_change_pct": 0.7455,
+          "change_5d_pct": 0.2653,
+          "turnover_amount": 230109.0,
+          "turnover_vs_20d": 0.6717,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
           "code": "603991.SH",
           "name": "领先股份",
           "day_change_pct": -1.1029,
           "change_5d_pct": 21.193,
           "turnover_amount": 35760.0,
           "turnover_vs_20d": 1.1871,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
+          "code": "605178.SH",
+          "name": "时空科技",
+          "day_change_pct": -2.1874,
+          "change_5d_pct": 3.4612,
+          "turnover_amount": 15568.0,
+          "turnover_vs_20d": 0.5714,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -733,18 +841,6 @@
           "change_5d_pct": 1.8961,
           "turnover_amount": 102154.0,
           "turnover_vs_20d": 0.5715,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
-          "code": "688003.SH",
-          "name": "天准科技",
-          "day_change_pct": -2.5729,
-          "change_5d_pct": 0.0505,
-          "turnover_amount": 6415225.0,
-          "turnover_vs_20d": 1.2769,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -787,18 +883,6 @@
           "quote_status": "ok"
         },
         {
-          "code": "688035.SH",
-          "name": "德邦科技",
-          "day_change_pct": 1.6164,
-          "change_5d_pct": -2.8002,
-          "turnover_amount": 4092669.0,
-          "turnover_vs_20d": 0.699,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
           "code": "688053.SH",
           "name": "思科瑞",
           "day_change_pct": 0.6182,
@@ -817,18 +901,6 @@
           "change_5d_pct": 1.0448,
           "turnover_amount": 14027250.0,
           "turnover_vs_20d": 0.599,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
-          "code": "688120.SH",
-          "name": "华海清科",
-          "day_change_pct": 2.4436,
-          "change_5d_pct": -7.631,
-          "turnover_amount": 12443884.0,
-          "turnover_vs_20d": 0.9397,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -883,18 +955,6 @@
           "quote_status": "ok"
         },
         {
-          "code": "688167.SH",
-          "name": "炬光科技",
-          "day_change_pct": 5.3497,
-          "change_5d_pct": 4.4367,
-          "turnover_amount": 9620898.0,
-          "turnover_vs_20d": 0.9477,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
           "code": "688170.SH",
           "name": "德龙激光",
           "day_change_pct": 1.5227,
@@ -907,12 +967,12 @@
           "quote_status": "ok"
         },
         {
-          "code": "688216.SH",
-          "name": "气派科技",
-          "day_change_pct": -0.1134,
-          "change_5d_pct": -0.6767,
-          "turnover_amount": 2319078.0,
-          "turnover_vs_20d": 0.5314,
+          "code": "688206.SH",
+          "name": "概伦电子",
+          "day_change_pct": 0.1781,
+          "change_5d_pct": -3.4009,
+          "turnover_amount": 6448316.0,
+          "turnover_vs_20d": 0.8145,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -925,18 +985,6 @@
           "change_5d_pct": -8.2921,
           "turnover_amount": 25958663.0,
           "turnover_vs_20d": 0.8743,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
-          "code": "688328.SH",
-          "name": "深科达",
-          "day_change_pct": 0.7787,
-          "change_5d_pct": 3.9746,
-          "turnover_amount": 4874631.0,
-          "turnover_vs_20d": 0.9469,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -1015,18 +1063,6 @@
           "quote_status": "ok"
         },
         {
-          "code": "688416.SH",
-          "name": "恒烁股份",
-          "day_change_pct": 0.7285,
-          "change_5d_pct": 0.2637,
-          "turnover_amount": 4069142.0,
-          "turnover_vs_20d": 0.7195,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
           "code": "688432.SH",
           "name": "有研硅",
           "day_change_pct": 0.915,
@@ -1051,12 +1087,12 @@
           "quote_status": "ok"
         },
         {
-          "code": "688478.SH",
-          "name": "晶升股份",
-          "day_change_pct": 0.4016,
-          "change_5d_pct": -0.8294,
-          "turnover_amount": 5101036.0,
-          "turnover_vs_20d": 0.9197,
+          "code": "688449.SH",
+          "name": "联芸科技",
+          "day_change_pct": -1.3756,
+          "change_5d_pct": -9.0474,
+          "turnover_amount": 10561981.0,
+          "turnover_vs_20d": 0.9804,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -1099,30 +1135,6 @@
           "quote_status": "ok"
         },
         {
-          "code": "688601.SH",
-          "name": "力芯微",
-          "day_change_pct": -3.1898,
-          "change_5d_pct": -1.5559,
-          "turnover_amount": 4597585.0,
-          "turnover_vs_20d": 1.2286,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
-          "code": "688652.SH",
-          "name": "京仪装备",
-          "day_change_pct": 0.9319,
-          "change_5d_pct": 11.242,
-          "turnover_amount": 8672183.0,
-          "turnover_vs_20d": 1.0633,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
           "code": "688709.SH",
           "name": "成都华微",
           "day_change_pct": 1.0962,
@@ -1141,18 +1153,6 @@
           "change_5d_pct": 1.7292,
           "turnover_amount": 7658519.0,
           "turnover_vs_20d": 0.6112,
-          "data_source": "tencent",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "ok"
-        },
-        {
-          "code": "688766.SH",
-          "name": "普冉股份",
-          "day_change_pct": 1.4304,
-          "change_5d_pct": -0.0451,
-          "turnover_amount": 6142387.0,
-          "turnover_vs_20d": 0.6124,
           "data_source": "tencent",
           "source": "provider_board",
           "member_source": "provider_board",
@@ -1195,6 +1195,18 @@
           "quote_status": "ok"
         },
         {
+          "code": "688835.SH",
+          "name": "高凯技术",
+          "day_change_pct": -0.8934,
+          "change_5d_pct": 11.9367,
+          "turnover_amount": 2152764.0,
+          "turnover_vs_20d": 0.8932,
+          "data_source": "tencent",
+          "source": "provider_board",
+          "member_source": "provider_board",
+          "quote_status": "ok"
+        },
+        {
           "code": "688981.SH",
           "name": "中芯国际",
           "day_change_pct": -1.1885,
@@ -1209,18 +1221,6 @@
         {
           "code": "920139.BJ",
           "name": "华岭股份",
-          "day_change_pct": null,
-          "change_5d_pct": null,
-          "turnover_amount": null,
-          "turnover_vs_20d": null,
-          "data_source": "eastmoney",
-          "source": "provider_board",
-          "member_source": "provider_board",
-          "quote_status": "no_data"
-        },
-        {
-          "code": "920186.BJ",
-          "name": "中科仪",
           "day_change_pct": null,
           "change_5d_pct": null,
           "turnover_amount": null,
@@ -2058,11 +2058,11 @@
         {
           "code": "688396.SH",
           "name": "华润微",
-          "day_change_pct": -0.7237,
-          "change_5d_pct": -5.6963,
-          "turnover_amount": 11127765.0,
-          "turnover_vs_20d": 0.6494,
-          "data_source": "tencent",
+          "day_change_pct": -0.72,
+          "change_5d_pct": -5.6908,
+          "turnover_amount": 537507936.0,
+          "turnover_vs_20d": 0.6425,
+          "data_source": "eastmoney",
           "source": "provider_board",
           "member_source": "provider_board",
           "quote_status": "ok"
@@ -2094,26 +2094,26 @@
         {
           "code": "688432.SH",
           "name": "有研硅",
-          "day_change_pct": 0.91,
-          "change_5d_pct": 4.8128,
-          "turnover_amount": 1232998402.0,
-          "turnover_vs_20d": 0.9492,
+          "day_change_pct": null,
+          "change_5d_pct": null,
+          "turnover_amount": null,
+          "turnover_vs_20d": null,
           "data_source": "eastmoney",
           "source": "provider_board",
           "member_source": "provider_board",
-          "quote_status": "ok"
+          "quote_status": "no_data"
         },
         {
           "code": "688449.SH",
           "name": "联芸科技",
-          "day_change_pct": -1.3756,
-          "change_5d_pct": -9.0474,
-          "turnover_amount": 10561981.0,
-          "turnover_vs_20d": 0.9804,
-          "data_source": "tencent",
+          "day_change_pct": null,
+          "change_5d_pct": null,
+          "turnover_amount": null,
+          "turnover_vs_20d": null,
+          "data_source": "eastmoney",
           "source": "provider_board",
           "member_source": "provider_board",
-          "quote_status": "ok"
+          "quote_status": "no_data"
         },
         {
           "code": "688469.SH",
@@ -2238,14 +2238,14 @@
         {
           "code": "688699.SH",
           "name": "明微电子",
-          "day_change_pct": 0.0998,
-          "change_5d_pct": 1.5178,
-          "turnover_amount": 2294495.0,
-          "turnover_vs_20d": 0.679,
-          "data_source": "tencent",
+          "day_change_pct": null,
+          "change_5d_pct": null,
+          "turnover_amount": null,
+          "turnover_vs_20d": null,
+          "data_source": "eastmoney",
           "source": "provider_board",
           "member_source": "provider_board",
-          "quote_status": "ok"
+          "quote_status": "no_data"
         },
         {
           "code": "688702.SH",
@@ -2438,51 +2438,6 @@
           "source": "provider_board",
           "member_source": "provider_board",
           "quote_status": "no_data"
-        }
-      ],
-      "excluded_members": [],
-      "invalid_members": []
-    },
-    {
-      "date": "2026-12-16",
-      "board_id": "custom_watch",
-      "board_name": "我的观察池",
-      "members": [
-        {
-          "code": "000001.SZ",
-          "name": "平安银行",
-          "day_change_pct": null,
-          "change_5d_pct": null,
-          "turnover_amount": null,
-          "turnover_vs_20d": null,
-          "data_source": "eastmoney",
-          "source": "custom_members",
-          "member_source": "custom_members",
-          "quote_status": "no_data"
-        },
-        {
-          "code": "300750.SZ",
-          "name": "宁德时代",
-          "day_change_pct": null,
-          "change_5d_pct": null,
-          "turnover_amount": null,
-          "turnover_vs_20d": null,
-          "data_source": "eastmoney",
-          "source": "custom_members",
-          "member_source": "custom_members",
-          "quote_status": "no_data"
-        },
-        {
-          "code": "600519.SH",
-          "name": "贵州茅台",
-          "day_change_pct": -0.7323,
-          "change_5d_pct": -0.5997,
-          "turnover_amount": 28209.0,
-          "turnover_vs_20d": 0.6796,
-          "data_source": "tencent",
-          "source": "custom_members",
-          "member_source": "custom_members",
-          "quote_status": "ok"
         }
       ],
       "excluded_members": [],
